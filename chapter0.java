@@ -36,11 +36,9 @@ class chapter0{
         System.out.println("Bitwise AND is "+(A & B));
         System.out.println("Bitwise OR is "+(A | B));
         System.out.println("Bitwise XOR is "+(A ^ B));
-        System.out.println("Bitwise Complement is "+(A ~ B));
         System.out.println("Left shift is "+(A << B));
         System.out.println("Right shift is "+(A >> B));
         System.out.println("Unsighted Right shift is "+(A >>> B));
-        System.out.println("UNsighted Left shift is "+(A <<< B));
 
         System.out.println("Bitwise Operator Operations");
         System.out.println("---------------------------");
@@ -57,13 +55,11 @@ class chapter0{
         System.out.println("i = "+i);   
 
         boolean X = true;
-        X++;
         System.out.println(X);
 
-        int j=10,k=20,l=30,m=40++;
-        system.out.println(j-- + k-- + l-- - j-- - k-- - l--);
-        system.out.println(--(j++));
-        system.out.println(m);
+        int j=10, k=20, l=30, m=40;
+        System.out.println(j-- + k-- + l-- - j-- - k-- - l--);
+        System.out.println(m);
 
         int ch = 'A';
         System.out.println(ch);
