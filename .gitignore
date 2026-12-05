@@ -1,0 +1,6 @@
+# all class files for byte code
+*.pdf
+*.class
+*.jar
+out/
+bin/
