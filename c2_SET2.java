@@ -56,6 +56,49 @@ System.out.println("he 2nd brother is the youngest one");
 else if(age1 > age2 && age2 > age3){
 System.out.println("he 3rd brother is the youngest one");
 }
+System.out.println("");
+System.out.println("______________________________________________________");
+
+System.out.println("THE OLDEST OF THREE BROTHERS BASED ON THEIR AGE");
+System.out.println("Enter the age of 1st brother : ");
+int age4 = SC.nextInt();
+System.out.println("Enter the age of 2nd brother : ");
+int age5 = SC.nextInt();
+System.out.println("Enter the age of 3rd brother : ");
+int age6 = SC.nextInt();
+if(age4 > age5 && age5 > age6){
+System.out.println("The 1st brother is the oldest one");
+}
+else if(age4 < age5 && age5 > age6){
+System.out.println("he 2nd brother is the oldest one");
+}
+else if(age4 < age5 && age5 < age6){
+System.out.println("he 3rd brother is the oldest one");
+}
+System.out.println("");
+System.out.println("______________________________________________________");
+
+System.out.println("CHECK IF THE YEAR IS LEAP YEAR");
+System.out.println("Enter the year");
+double year = SC.nextInt();
+if((year%4) == 0){
+if((year%100) == 0){
+if((year%400) == 0){
+System.out.println("It is a leap year");
+}
+else{
+System.out.println("It is not a leap year");
+}
+}
+else{
+System.out.println("It is not a leap year");
+}
+}
+else{
+System.out.println("It is not a leap year");
+}
+System.out.println("");
+System.out.println("______________________________________________________");
 
 }
 }
