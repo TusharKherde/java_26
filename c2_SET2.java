@@ -81,9 +81,9 @@ System.out.println("______________________________________________________");
 System.out.println("CHECK IF THE YEAR IS LEAP YEAR");
 System.out.println("Enter the year");
 double year = SC.nextInt();
-if((year%4) == 0){
-if((year%100) == 0){
-if((year%400) == 0){
+if((year % 4) == 0){
+if((year % 100) == 0){
+if((year % 400) == 0){
 System.out.println("It is a leap year");
 }
 else{
@@ -96,6 +96,23 @@ System.out.println("It is not a leap year");
 }
 else{
 System.out.println("It is not a leap year");
+}
+System.out.println("");
+System.out.println("______________________________________________________");
+
+System.out.println("CHECCK IF THE NUMBER IS DIVISIBLE BY 5 AND 11");
+System.out.println("Enter any number : ");
+double N = SC.nextDouble();
+if((N % 5) == 0){
+if((N % 11) == 0){
+System.out.println("The number is divisibe by 5 and 11");
+}
+else{
+System.out.println("Not divisible by 11");
+}
+}
+else{
+System.out.println("Not divisible by 5");
 }
 System.out.println("");
 System.out.println("______________________________________________________");
