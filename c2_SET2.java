@@ -100,7 +100,7 @@ System.out.println("It is not a leap year");
 System.out.println("");
 System.out.println("______________________________________________________");
 
-System.out.println("CHECCK IF THE NUMBER IS DIVISIBLE BY 5 AND 11");
+System.out.println("CHECK IF THE NUMBER IS DIVISIBLE BY 5 AND 11");
 System.out.println("Enter any number : ");
 double N = SC.nextDouble();
 if((N % 5) == 0){
@@ -114,6 +114,37 @@ System.out.println("Not divisible by 11");
 else{
 System.out.println("Not divisible by 5");
 }
+System.out.println("");
+System.out.println("______________________________________________________");
+
+System.out.println("CHECK WHETHER THE NUMBER IS DIVISIBLE BY EITHER 3 OR 7");
+System.out.println("Enter any number : ");
+double n = SC.nextDouble();
+
+if((n % 3) == 0){
+System.out.println("The number is divisible by 3");
+}
+else if(n % 7 == 0){
+System.out.println("The number is divisible by 7");
+}
+else{
+System.out.println("Not divisible by both");
+}
+System.out.println("");
+System.out.println("______________________________________________________");
+
+System.out.println("CHECK IF THE INPUT NUMBER IS OF TWO, THREE OR FOUR DIGIT");
+System.out.println("Enter a number : ");
+int NUM = SC.nextInt();
+int count = 0;
+while(NUM != 0){
+NUM = NUM/10;
+count++;
+}
+if(count == 1){System.out.println("The no if of one digit");}
+if(count == 2){System.out.println("The no if of two digit");}
+if(count == 3){System.out.println("The no if of three digit");}
+if(count == 4){System.out.println("The no if of Four digit");}
 System.out.println("");
 System.out.println("______________________________________________________");
 
