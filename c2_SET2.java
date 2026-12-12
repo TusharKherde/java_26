@@ -148,5 +148,36 @@ if(count == 4){System.out.println("The no if of Four digit");}
 System.out.println("");
 System.out.println("______________________________________________________");
 
+System.out.println("CHECK IF A NUMBER IS DIVISIBLE BY 2 BUT NOT 5");
+System.out.println("Enter any number : ");
+double A = SC.nextDouble();
+if((A % 2) == 0){
+if((A % 5) != 0){
+System.out.println("The number is divisible by 2 but not 5");
+}else{
+System.out.println("The number is divisible by both");
+}
+}
+else{ 
+System.out.println("the number is not divisible by 2");
+}
+System.out.println("");
+System.out.println("______________________________________________________");
+
+System.out.println("CHECK IF THE PERSON IS ELIGIBLE FOR A SCHOLARSHIP BASED ON MARKS AND FAMILY INCOME");
+System.out.println("Enter your Marks out of 500 : ");
+double marks = SC.nextDouble();
+System.out.println("Enter your family income : ");
+double income = SC.nextDouble();
+if(marks > 150 && income <= 100000){
+System.out.println("You are eligible for Scholarship");
+}
+else{
+System.out.println("You are not eligible for Scholarship");
+}
+System.out.println("");
+System.out.println("______________________________________________________");
+
+
 }
 }
