@@ -61,8 +61,31 @@ System.out.println("The input is a Vowel");
 else{
 System.out.println("The input is a Consonant");
 }
+System.out.println("");
+System.out.println("_________________________________________________________________");
 
+System.out.println("FIND THE ASCII VALUE OF THE INPUT");
+System.out.println("Enter any value : ");
+char val = SC.next().charAt(0);
+int ASCII = val;
+System.out.println("The ASCII value of "+val+" is - "+ASCII);
+System.out.println("");
+System.out.println("_________________________________________________________________");
 
+System.out.println("CHECK IF THE INPUT CHARACTER IS AN ALPHABET");
+System.out.println("Enter any character : ");
+char IN = SC.next().charAt(0);
+if(Character.isLetter(in)){
+System.out.println("The input character is an Alphabet");
+}
+else if(Character.isDigit(in)){
+System.out.println("The input character is a digit");
+}
+else if(!Character.isLetterOrDigit(in) && !Character.isWhitespace(in)){
+System.out.println("The input character is a Special Symbol");
+}
+System.out.println("");
+System.out.println("_________________________________________________________________");
 
 
 
