@@ -21,6 +21,46 @@ System.out.println("The input character is a Special Symbol");
 System.out.println("");
 System.out.println("_________________________________________________________________");
 
+System.out.println("CONNVERT AN INPUT CHARACTER TO UPPERCASE");
+System.out.println("Enter any character :");
+char ch = SC.next().charAt(0);
+if(Character.isUpperCase(ch)){
+System.out.println("The input character is already uppercase");
+}
+else if(Character.isLowerCase(ch)){
+ch = Character.toUpperCase(ch);
+System.out.println("The Character is converted Successfully");
+System.out.println("Result : "+ch);
+}
+System.out.println("");
+System.out.println("_________________________________________________________________");
+
+System.out.println("CONNVERT AN INPUT CHARACTER TO LOWERCASE");
+System.out.println("Enter any character :");
+char Low = SC.next().charAt(0);
+if(Character.isLowerCase(Low)){
+System.out.println("The input character is already Lowercase");
+}
+else if(Character.isLowerCase(Low)){
+Low = Character.toUpperCase(Low);
+System.out.println("The Character is converted Successfully");
+System.out.println("Result : "+Low);
+}
+System.out.println("");
+System.out.println("_________________________________________________________________");
+
+System.out.println("CHECK WHETER A CHARCTER IS A VOWEL OR CONSONANT");
+System.out.println("Enter the Alphabet : ");
+char alph = SC.next().charAt(0);
+if(!Character.isLetter(alph)){
+System.out.println(alph + " is NOT a letter (it is a digit or special symbol).");
+}
+else if("aeiou".indexOf(alph) != -1){
+System.out.println("The input is a Vowel");
+}
+else{
+System.out.println("The input is a Consonant");
+}
 
 
 
