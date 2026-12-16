@@ -28,6 +28,45 @@ System.out.println("The student is Failed");
 }
 
 
+System.out.println("___________________________");
+System.out.println("ELECTRICITY BILL CALCULATOR");
+System.out.println("___________________________");
+System.out.println("Slab Rates applied are :");
+System.out.println("o-100 units     - ₹3.96/unit");
+System.out.println("101-300 units   - ₹10.80/unit");
+System.out.println("301-500 units   - ₹15.03/unit");
+System.out.println("Above 500 units - ₹17.53/unit");
+System.out.println("");
+System.out.println("Enter the units used : ");
+double unit_usr = SC.nextInt();
+double unit1 = 3.96;
+double unit2 = 10.80;
+double unit3 = 15.03;
+double unit4 = 17.53;
+double total = unit_usr * unit1;
+if(unit_usr <= 100){
+System.out.println("The electricity bill will be ₹"+total);
+}
+else if (unit_usr >= 101 && unit_usr <= 300){
+double ex_unit = unit_usr - 100;
+double ex_rps = ex_unit * unit2;
+total = total + ex_rps;
+System.out.println("The electricity bill will be ₹"+total);
+}
+else if (unit_usr >= 301 && unit_usr <= 500){
+double ex_unit1 = unit_usr - 100;
+double ex_rps1 = ex_unit1 * unit3;
+total = total + ex_rps1;
+System.out.println("The electricity bill will be ₹"+total);
+}
+else if (unit_usr >= 501){
+double ex_unit2 = unit_usr - 100;
+double ex_rps2 = ex_unit2 * unit4;
+total = total + ex_rps2;
+System.out.println("The electricity bill will be ₹"+total);
+}
+
+
 
 
 }
