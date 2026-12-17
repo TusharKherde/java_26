@@ -67,6 +67,38 @@ System.out.println("The electricity bill will be ₹"+total);
 }
 
 
+System.out.println("___________________________");
+System.out.println("ATM WITHDRAWL WITH BANK BALANCE CHECKING");;
+System.out.println("___________________________");
+System.out.println("");
+System.out.println("would you like to");
+System.out.println("1. Check Bank balance");
+System.out.println("2. Deposit Money");
+System.out.println("3. Withdraw Money");
+System.out.println("");
+System.out.println("Enter your choice : ");
+int choice = SC.nextInt();
+double balance = 1000;
+double deposit = 0;
+double withdraw = 0;
+switch(choice){
+case 1 : 
+System.out.println("You have "+balance+" rs in your account");
+break;
+case 2 : 
+System.out.println("Enter the amount to be deposited : ");
+double amt = SC.nextDouble();
+deposit = balance + amt;
+System.out.println("You account has "+deposit+ " rs in your account");
+break;
+case 3 :
+System.out.println("Enter the amount of withdrawl : ");
+double with = SC.nextDouble();
+withdraw = deposit - with;
+System.out.println("Your account has "+withdraw+" rs in your account");
+break;
+}
+
 
 
 }
