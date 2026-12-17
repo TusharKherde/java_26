@@ -99,6 +99,27 @@ System.out.println("Your account has "+withdraw+" rs in your account");
 break;
 }
 
+System.out.println("___________________________");
+System.out.println("PREDEFINED LOGIN SYSTEM");;
+System.out.println("___________________________");
+System.out.println("");
+String username = "tusharkherde";
+int pass = 1234;
+System.out.println("User name : ");
+String input_user = SC.next();
+System.out.println("Password : ");
+int input_pass = SC.nextInt();
+if (input_user.equals(username)){
+if (input_pass == pass){
+System.out.println("Logged in Successfully");
+}
+else{
+System.out.println("Invalid password");
+}
+}
+else{
+System.out.println("Invalid Credentials");
+}
 
 
 }
