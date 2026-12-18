@@ -100,7 +100,7 @@ break;
 }
 
 System.out.println("___________________________");
-System.out.println("PREDEFINED LOGIN SYSTEM");;
+System.out.println("PREDEFINED LOGIN SYSTEM");
 System.out.println("___________________________");
 System.out.println("");
 String username = "tusharkherde";
@@ -120,6 +120,52 @@ System.out.println("Invalid password");
 else{
 System.out.println("Invalid Credentials");
 }
+System.out.println("______________________________");
+System.out.println("INCOME TAX BASED ON TAX SLAB");
+System.out.println("______________________________");
+System.out.println("");
+System.out.println("Income slabs states to have income above");
+System.out.println("rs 4,00,000 for tax to be applied");
+System.out.println("");
+System.out.println("Enter your income : ");
+double income = SC.nextDouble();
+double tax = 0;
+if(income <= 400000){
+System.out.println("No Tax Applied");
+}
+else if(income <= 800000){
+System.out.println("5% tax applied");
+tax = 0.05*income;
+System.out.println("Your tax will be rs"+tax);
+}
+else if(income <= 1200000){
+System.out.println("10% tax applied");
+tax = 0.1*income;
+System.out.println("Your tax will be rs"+tax);
+}
+else if(income <= 1600000){
+System.out.println("15% tax applied");
+tax = 0.15*income;
+System.out.println("Your tax will be rs"+tax);
+}
+else if(income <= 2000000){
+System.out.println("20% tax applied");
+tax = 0.20*income;
+System.out.println("Your tax will be rs"+tax);
+}
+else if(income <= 2400000){
+System.out.println("25% tax applied");
+tax = 0.25*income;
+System.out.println("Your tax will be rs"+tax);
+}
+else if(income > 2400000){
+System.out.println("30% tax applied");
+tax = 0.30*income;
+System.out.println("Your tax will be rs"+tax);
+}
+
+
+
 
 
 }
