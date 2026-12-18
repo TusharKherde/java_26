@@ -164,7 +164,32 @@ tax = 0.30*income;
 System.out.println("Your tax will be rs"+tax);
 }
 
-
+System.out.println("______________________________");
+System.out.println("DISCOUNT SYSTEM");
+System.out.println("______________________________");
+System.out.println("");
+System.out.println("Enter your total shopping amount : ");
+double amount = SC.nextDouble();
+double discount = 0;
+if (amount < 1000){
+System.out.println ("No discount apply");
+}
+else if (amount < 2500){
+discount = 0.03*amount;
+System.out.println ("Your amount after 3% discount will be rs"+discount);
+}
+else if (amount < 5000){
+discount = 0.05*amount;
+System.out.println ("Your amount after 3% discount will be rs"+discount);
+}
+else if (amount < 10000){
+discount = 0.07*amount;
+System.out.println ("Your amount after 3% discount will be rs"+discount);
+}
+else if (amount > 10000){
+discount = 0.1*amount;
+System.out.println ("Your amount after 3% discount will be rs"+discount);
+}
 
 
 
