@@ -191,6 +191,37 @@ discount = 0.1*amount;
 System.out.println ("Your amount after 3% discount will be rs"+discount);
 }
 
+System.out.println("______________________________");
+System.out.println("EMPLOYEE BONUS CALCULATOR");
+System.out.println("______________________________");
+System.out.println("");
+System.out.println("Note : Bonus is only applied only after 2 or more years of experience");
+System.out.println("Enter your salary : ");
+double salary = SC.nextDouble();
+System.out.println("Enter the experience you have in years : ");
+double exp = SC.nextDouble();
+double bonus = 0;
+if (exp < 2){
+System.out.println("NO bonus applied");
+}
+else if (exp < 5){
+bonus = 0.05*salary;
+System.out.println("5% bonus applied");
+System.out.println("bonus : "+bonus);
+}
+else if (exp < 7){
+bonus = 0.07*salary;
+System.out.println("7% bonus applied");
+System.out.println("bonus : "+bonus);
+}
+else if (exp < 10){
+bonus = 0.10*salary;
+System.out.println("10% bonus applied");
+System.out.println("bonus : "+bonus);
+}
+
+
+
 
 
 }
