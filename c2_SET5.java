@@ -220,6 +220,36 @@ System.out.println("10% bonus applied");
 System.out.println("bonus : "+bonus);
 }
 
+System.out.println("______________________________");
+System.out.println("BASIC CALCULATOR");
+System.out.println("______________________________");
+System.out.println("");
+System.out.println("1. Addition");
+System.out.println("2. Subtraction");
+System.out.println("3. multiplication");
+System.out.println("4. Division");
+System.out.println("enter two numbers");
+int num1 = SC.nextInt();
+int num2 = SC.nextInt();
+int all = 0;
+System.out.println("Enter a number to choose operation (1 to 4) : ");
+int in = SC.nextInt();
+switch(in){
+case 1 : all = num1 + num2;
+System.out.println("Addition : "+all);
+break;
+case 2 : all = num1 - num2;
+System.out.println("Subtraction : "+all);
+break;
+case 3 : all = num1 * num2;
+System.out.println("Multiplication : "+all);
+break;
+case 4 : all = num1 / num2;
+System.out.println("Division : "+all);
+break;
+default: System.out.println("Invalid input. please re-enter the number correctly");
+break;
+}
 
 
 
