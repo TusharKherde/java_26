@@ -251,6 +251,29 @@ default: System.out.println("Invalid input. please re-enter the number correctly
 break;
 }
 
+SC.nextLine();
+
+System.out.println("__________________________________");
+System.out.println("IDENTIFY SEASON BASED ON THE MONTH");
+System.out.println("__________________________________");
+
+System.out.println("Enter the month:");
+
+String month = SC.next();
+
+System.out.println("You entered: " + month);
+
+String season = switch(month.toLowerCase()) {
+    case "march", "april", "may" -> "Summer";
+    case "june", "july", "august", "september" -> "Monsoon";
+    case "october", "november" -> "Post-Monsoon (Autumn)";
+    case "december", "january", "february" -> "Winter";
+    default -> "Invalid month";
+};
+
+System.out.println("Season: " + season);
+
+
 
 
 
