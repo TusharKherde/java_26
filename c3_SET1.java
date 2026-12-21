@@ -98,6 +98,17 @@ TOTAL = TOTAL + i;
 }
 System.out.println("Sum of odd numbers = "+TOTAL);
 
+System.out.println("");
+System.out.println("____________________________________");
+System.out.println("NUMBERS DIVISIBLE BY 5 FORM 1 TO 100");
+System.out.println("____________________________________");
+System.out.println("");
+for(int i=1; i<=100; i++){
+if((i%5)==0){
+System.out.print(i+" ");
+}
+}
+
 
 
 }
