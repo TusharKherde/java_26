@@ -256,7 +256,7 @@ SC.nextLine();
 System.out.println("__________________________________");
 System.out.println("IDENTIFY SEASON BASED ON THE MONTH");
 System.out.println("__________________________________");
-
+System.out.println("");
 System.out.println("Enter the month:");
 
 String month = SC.next();
@@ -273,6 +273,36 @@ String season = switch(month.toLowerCase()) {
 
 System.out.println("Season: " + season);
 
+System.out.println("__________________________________");
+System.out.println("MENU DRIVEN RESTAURENT BILLING SYSTEM");
+System.out.println("__________________________________");
+System.out.println("");
+System.out.println(" =====  Menu  =====");
+System.out.println("no  name of item    price");
+System.out.println("1	Veg Sandwich	60");
+System.out.println("2	Cheese Pizza	120");
+System.out.println("3	Veg Burger	80");
+System.out.println("4	French Fries	70");
+System.out.println("5	Cold Coffee	90");
+System.out.println("__________________________________");
+System.out.println("how many items are you ordering : ");
+int N = SC.nextInt();
+int j = 1;
+int TOT = 0;
+for (int i=0; i<N; i++){
+System.out.println("Enter your order number : ");
+int ord_j = SC.nextInt();
+j = switch(ord_j){
+case 1 -> 60;
+case 2 -> 120;
+case 3 -> 80;
+case 4 -> 70;
+case 5 -> 90;
+default -> 0;
+};
+TOT = TOT + j;
+}
+System.out.println("your total bill will be "+ TOT);
 
 
 
