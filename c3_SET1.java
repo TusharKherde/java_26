@@ -55,7 +55,48 @@ table = i * num;
 System.out.println(num+" X "+i+" = "+table);
 }
 
+System.out.println("");
+System.out.println("__________________________________");
+System.out.println("SUM OF NUMBERS FORM 1 TO N");
+System.out.println("__________________________________");
+System.out.println("");
+System.out.println("Enter number : ");
+int N = SC.nextInt();
+int total=0;
+for(int i=1; i<=N; i++){
+total = total + N;
+}
+System.out.println("Sum = "+total);
 
+System.out.println("");
+System.out.println("__________________________________");
+System.out.println("SUM OF EVEN NUMBERS FORM 1 TO N");
+System.out.println("__________________________________");
+System.out.println("");
+System.out.println("Enter number : ");
+int Num = SC.nextInt();
+int Total=0;
+for(int i=1; i<=Num; i++){
+if((i%2)==0){
+Total = Total + i;
+}
+}
+System.out.println("Sum of even numbers = "+Total);
+
+System.out.println("");
+System.out.println("__________________________________");
+System.out.println("SUM OF ODD NUMBERS FORM 1 TO N");
+System.out.println("__________________________________");
+System.out.println("");
+System.out.println("Enter number : ");
+int NUM = SC.nextInt();
+int TOTAL=0;
+for(int i=1; i<=NUM; i++){
+if((i%2)!=0){
+TOTAL = TOTAL + i;
+}
+}
+System.out.println("Sum of odd numbers = "+TOTAL);
 
 
 
