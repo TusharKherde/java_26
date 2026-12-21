@@ -57,7 +57,7 @@ System.out.println(num+" X "+i+" = "+table);
 
 System.out.println("");
 System.out.println("__________________________________");
-System.out.println("SUM OF NUMBERS FORM 1 TO N");
+System.out.println("SUM OF NUMBERS FROM 1 TO N");
 System.out.println("__________________________________");
 System.out.println("");
 System.out.println("Enter number : ");
@@ -70,7 +70,7 @@ System.out.println("Sum = "+total);
 
 System.out.println("");
 System.out.println("__________________________________");
-System.out.println("SUM OF EVEN NUMBERS FORM 1 TO N");
+System.out.println("SUM OF EVEN NUMBERS FROM 1 TO N");
 System.out.println("__________________________________");
 System.out.println("");
 System.out.println("Enter number : ");
@@ -85,7 +85,7 @@ System.out.println("Sum of even numbers = "+Total);
 
 System.out.println("");
 System.out.println("__________________________________");
-System.out.println("SUM OF ODD NUMBERS FORM 1 TO N");
+System.out.println("SUM OF ODD NUMBERS FROM 1 TO N");
 System.out.println("__________________________________");
 System.out.println("");
 System.out.println("Enter number : ");
@@ -100,7 +100,7 @@ System.out.println("Sum of odd numbers = "+TOTAL);
 
 System.out.println("");
 System.out.println("____________________________________");
-System.out.println("NUMBERS DIVISIBLE BY 5 FORM 1 TO 100");
+System.out.println("NUMBERS DIVISIBLE BY 5 FROM 1 TO 100");
 System.out.println("____________________________________");
 System.out.println("");
 for(int i=1; i<=100; i++){
@@ -109,6 +109,17 @@ System.out.print(i+" ");
 }
 }
 
+System.out.println("");
+System.out.println("____________________________________");
+System.out.println("SQUARES OF NUMBERS FROM 1 TO N");
+System.out.println("____________________________________");
+System.out.println("");
+System.out.println("Enter your number : ");
+int in = SC.nextInt();
+for(int i=0; i<=in; i++){
+int sq = i*i;
+System.out.print(sq+" ");
+}
 
 
 }
