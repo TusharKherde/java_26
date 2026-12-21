@@ -42,6 +42,22 @@ System.out.print(i+" ");
 }
 }
 
+System.out.println("");
+System.out.println("__________________________________");
+System.out.println("PRINT MULTIPLICATION TABLE OF A GIVEN NUMBER");
+System.out.println("__________________________________");
+System.out.println("");
+System.out.println("Enter any number : ");
+int num = SC.nextInt();
+int table = 0;
+for(int i=1; i<=10; i++){
+table = i * num;
+System.out.println(num+" X "+i+" = "+table);
+}
+
+
+
+
 
 }
 }
