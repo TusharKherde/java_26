@@ -60,6 +60,15 @@ nm = nm / 10;
 }
 System.out.println("First digit : "+nm);
 
+System.out.println("");
+System.out.println("____________________________________");
+System.out.println("THE LAST DIGIT OF A GIVEN NUMBER");
+System.out.println("____________________________________");
+System.out.println("");
+System.out.println("Enter the number : ");
+int NUM = SC.nextInt();
+NUM = NUM % 10;
+System.out.println("Last digit : "+NUM);
 
 
 }
