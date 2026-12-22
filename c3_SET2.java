@@ -33,6 +33,21 @@ num = num / 10;
 }
 System.out.println(count);
 
+System.out.println("");
+System.out.println("____________________________________");
+System.out.println("RVERSE THE NUMBER OF DIGITS OF A GIVEN NUMBER");
+System.out.println("____________________________________");
+System.out.println("");
+System.out.println("Enter the number : ");
+int n = SC.nextInt();
+int temp = 0;
+while(n > 0){
+temp = n % 10;
+System.out.print(temp);
+n = n / 10;
+}
+
+
 
 }
 }
