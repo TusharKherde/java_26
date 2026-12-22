@@ -47,6 +47,19 @@ System.out.print(temp);
 n = n / 10;
 }
 
+System.out.println("");
+System.out.println("____________________________________");
+System.out.println("THE FIRST DIGIT OF A GIVEN NUMBER");
+System.out.println("____________________________________");
+System.out.println("");
+System.out.println("Enter the number : ");
+int nm = SC.nextInt();
+int Temp = 0;
+while(nm > 10){
+nm = nm / 10;
+}
+System.out.println("First digit : "+nm);
+
 
 
 }
