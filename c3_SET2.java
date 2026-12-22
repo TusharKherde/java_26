@@ -85,6 +85,20 @@ nm1 = nm1 / 10;
 Sum = nm1 + tem;
 System.out.println("Sum : "+Sum);
 
+System.out.println("");
+System.out.println("____________________________________");
+System.out.println("PRODUCT OF DIGITS OF A GIVEN NUMBER");
+System.out.println("____________________________________");
+System.out.println("");
+System.out.println("Enter the number : ");
+int IN = SC.nextInt();
+int Total = 1;
+while(IN > 0){
+int last = IN % 10;
+Total = Total * last;
+IN = IN / 10;
+}
+System.out.println(Total);
 
 
 
