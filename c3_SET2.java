@@ -70,6 +70,24 @@ int NUM = SC.nextInt();
 NUM = NUM % 10;
 System.out.println("Last digit : "+NUM);
 
+System.out.println("");
+System.out.println("_______________________________________________");
+System.out.println("SUM OF THE FIRST & LAST DIGIT OF A GIVEN NUMBER");
+System.out.println("_______________________________________________");
+System.out.println("");
+System.out.println("Enter the number : ");
+int nm1 = SC.nextInt();
+int tem = nm1 % 10;
+int Sum = 0;
+while(nm1 > 10){
+nm1 = nm1 / 10;
+}
+Sum = nm1 + tem;
+System.out.println("Sum : "+Sum);
+
+
+
+
 
 }
 }
