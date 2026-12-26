@@ -10,32 +10,82 @@ System.out.println("____________________________________");
 System.out.println("");
 System.out.println("Enter the number : ");
 int n1 = SC.nextInt();
-if((n1%1) == 0){
-if((n1%n1) == 0){
-System.out.println("The given number "+n1+" is Prime");
+int count = 0;
+for(int i=2; i*i<=n1; i++){
+if((n1%i) == 0){
+count++;
+break;
 }
+}
+if(count == 0){
+System.out.println("The given number "+n1+" is Prime");
 }
 else{
 System.out.println("The given number is not prime");
 }
 
 System.out.println("");
-System.out.println("____________________________________");
-System.out.println("PRINT THE PRIME NUMBER FROM 1 TO N");
-System.out.println("____________________________________");
+System.out.println("_______________________________________________________");
+System.out.println("PRINT & CALCULATE THE TOTAL PRIME NUMBER FROM 1 TO N");
+System.out.println("_______________________________________________________");
 System.out.println("");
 System.out.println("Enter the limit (N) : ");
 int n2 = SC.nextInt();
-for(int i=0; i<=n2; i++){
-if((n2%1)==0){
-if((n2%n2)==0){
-System.out.println(i+" ");
+int Count = 0;
+for(int i=2; i<=n2; i++){
+int flag = 0;
+for(int j=2;j*j<=i; j++){
+if((i%j) == 0){
+flag=1;
+break;
 }
 }
-else{
-System.out.println("Invalid Input");
+if(flag == 0){
+Count++;
+System.out.println(i);
 }
 }
+System.out.println("the Total prime numbers are "+Count);
+
+System.out.println("");
+System.out.println("_______________________________________________________");
+System.out.println("SUM OF THE PRIME NUMBER FROM 1 TO N");
+System.out.println("_______________________________________________________");
+System.out.println("");
+System.out.println("Enter the limit (N) : ");
+int n3 = SC.nextInt();
+int COUNT = 0;
+int total = 0;
+for(int i=2; i<=n3; i++){
+int Flag = 0;
+for(int j=2;j*j<=i; j++){
+if((i%j) == 0){
+Flag=1;
+break;
+}
+}
+if(Flag == 0){
+COUNT++;
+total = total+i;
+}
+}
+System.out.println("the Total prime numbers are "+COUNT+" and total is "+total);
+
+System.out.println("");
+System.out.println("_______________________________________________________");
+System.out.println("FIND HCF / GDC OF TWO NUMBERS");
+System.out.println("_______________________________________________________");
+System.out.println("");
+System.out.println("Enter the two numbers for HCF : ");
+int N1 = SC.nextInt();
+int N2 = SC.nextInt();
+int div = 0;
+while(N2 != 0){
+div = N1%N2;
+N1 = N2;
+N2 = div; 
+}
+System.out.println("The HCF is : "+N1);
 
 
 
