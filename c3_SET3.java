@@ -87,6 +87,26 @@ N2 = div;
 }
 System.out.println("The HCF is : "+N1);
 
+System.out.println("");
+System.out.println("_______________________________________________________");
+System.out.println("CHECK WHETHER TWO NUMBERS ARE CO-PRIME");
+System.out.println("_______________________________________________________");
+System.out.println("");
+System.out.println("Enter the two numbers : ");
+int N3 = SC.nextInt();
+int N4 = SC.nextInt();
+int Div = 0;
+while(N2 != 0){
+Div = N3%N4;
+N3 = N4;
+N4 = Div; 
+}
+if (N3 == 1){
+System.out.println("The num "+N3+" and num " +N4+ " are co prime");
+}
+else{
+System.out.println("The num "+N3+" and num " +N4+ " are not co prime");
+}
 
 
 }
