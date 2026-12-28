@@ -122,9 +122,9 @@ System.out.print(i+" ");
 }
 
 System.out.println("");
-System.out.println("___________________________________");
-System.out.println("COUNT FACTORS OF A GIVEN NUMBER");
-System.out.println("___________________________________");
+System.out.println("_________________________________________");
+System.out.println("COUNT & ADD FACTORS OF A GIVEN NUMBER");
+System.out.println("_________________________________________");
 System.out.println("");
 System.out.println("Enter the numbers : ");
 int Num = SC.nextInt();
