@@ -121,7 +121,24 @@ System.out.print(i+" ");
 }
 }
 
-
+System.out.println("");
+System.out.println("___________________________________");
+System.out.println("COUNT FACTORS OF A GIVEN NUMBER");
+System.out.println("___________________________________");
+System.out.println("");
+System.out.println("Enter the numbers : ");
+int Num = SC.nextInt();
+int COU = 0;
+int val = 0;
+for(int i=1; i<=Num; i++){
+if((Num % i) == 0){
+System.out.print(i+" ");
+val = val + i;
+COU++;
+}
+}
+System.out.println("Total no of factors are : "+COU);
+System.out.println("Total of factors is : "+val);
 
 
 }
