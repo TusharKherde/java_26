@@ -108,6 +108,21 @@ else{
 System.out.println("The num "+N3+" and num " +N4+ " are not co prime");
 }
 
+System.out.println("");
+System.out.println("___________________________________");
+System.out.println("PRINTS FACTORS OF A GIVEN NUMBER");
+System.out.println("___________________________________");
+System.out.println("");
+System.out.println("Enter the numbers : ");
+int N = SC.nextInt();
+for(int i=1; i<=N; i++){
+if((N % i) == 0){
+System.out.print(i+" ");
+}
+}
+
+
+
 
 }
 }
