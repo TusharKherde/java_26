@@ -89,6 +89,26 @@ System.out.println("The HCF is : "+N1);
 
 System.out.println("");
 System.out.println("_______________________________________________________");
+System.out.println("FIND LCM OF TWO NUMBERS");
+System.out.println("_______________________________________________________");
+System.out.println("");
+System.out.println("Enter the two numbers : ");
+int a = SC.nextInt();
+int b = SC.nextInt();
+int num1 = a;
+int num2 = b;
+int D = 0;
+while(b != 0){
+D = a%b;
+a = b;
+b = D; 
+}
+int gcd = a;
+int lcm = (num1/gcd)*num2;
+System.out.println("The lcm will be "+lcm);
+
+System.out.println("");
+System.out.println("_______________________________________________________");
 System.out.println("CHECK WHETHER TWO NUMBERS ARE CO-PRIME");
 System.out.println("_______________________________________________________");
 System.out.println("");
