@@ -33,5 +33,32 @@ else{
 System.out.println("It is not an armstrong number");
 }
 
+System.out.println(" ");
+System.out.println("__________________________________________");
+System.out.println("PRINT THE ARMSTRONG NUMBER FROM 1 TO N");
+System.out.println("__________________________________________");
+System.out.println(" ");
+System.out.println("Enter the number (limit) : ");// take input from user
+int In = SC.nextInt();
+int Count = 0;// for counting the digit
+for (int i=0; i<=in; i++){
+int Num = i;
+while(Num > 0){
+count++;
+Num = Num / 10;// removing the number after the counting of iteration
+}
+double Total = 0;
+while(Num != 0){
+int Last = Num%10;
+double Sum = Math.pow(Last, Count);
+Total  = Total + Sum;
+Num = Num / 10;
+}
+System.out.println("The Armstrong number will be : ");
+if(Total == Num){
+System.out.print(Num+" ");
+}
+}
+
 }
 }
