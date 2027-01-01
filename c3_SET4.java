@@ -2,9 +2,9 @@ import java.util.*;
 
 public class c3_SET4{
 
-public static void main(String[] args){
-Scanner SC = new Scanner(System.in);
+public class Armstrong{
 
+public static void check(){
 System.out.println(" ");
 System.out.println("_______________________________ ");
 System.out.println("CHECK THE ARMSTRONG NUMBER");
@@ -32,6 +32,13 @@ System.out.println("It is an armstrong number");
 else{
 System.out.println("It is not an armstrong number");
 }
+}
+}
+
+public static void main(String[] args){
+Scanner SC = new Scanner(System.in);
+
+Armstrong.check();
 
 System.out.println(" ");
 System.out.println("__________________________________________");
@@ -41,10 +48,10 @@ System.out.println(" ");
 System.out.println("Enter the number (limit) : ");// take input from user
 int In = SC.nextInt();
 int Count = 0;// for counting the digit
-for (int i=0; i<=in; i++){
+for (int i=0; i<=In; i++){
 int Num = i;
 while(Num > 0){
-count++;
+Count++;
 Num = Num / 10;// removing the number after the counting of iteration
 }
 double Total = 0;
